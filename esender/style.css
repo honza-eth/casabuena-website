@@ -97,3 +97,79 @@ aside { border-left: 3px solid var(--sodium); background: #111a22; margin-bottom
   .step, .choice, aside { break-inside: avoid }
   aside { background: none }
 }
+
+/* Illustrated eSender registration */
+.wechat { display: flow-root }
+.paper-only { display: none }
+.walk { clear: both; margin-top: 1.5rem }
+.walk summary {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+  padding: 1rem 1.25rem; cursor: pointer; list-style: none;
+  background: var(--sodium); color: var(--night); font-weight: 600;
+  line-height: 1.3; border-radius: 2px;
+}
+.walk summary::-webkit-details-marker { display: none }
+.walk summary:hover { background: #ffb85a }
+.walk summary::after { content: "+"; font: 500 1.5rem/1 var(--mono) }
+.walk[open] summary::after { content: "−" }
+.walk, .frame { scroll-margin-top: 1rem }
+.frame {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 46%);
+  align-items: center; gap: 2rem; padding: 2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.sheet:last-child .frame:last-child { padding-bottom: 0; border-bottom: 0 }
+.counter { font: 500 .875rem var(--mono); text-transform: uppercase; color: var(--sodium) }
+.frame h3 { margin: .55rem 0 0; line-height: 1.16; font-size: 1.55rem; text-wrap: balance }
+.frame b { color: var(--fog); font-weight: 600 }
+.screen, .photos { width: 100%; max-width: 22rem; justify-self: center; border-radius: 4px }
+.screen { aspect-ratio: var(--ratio); position: relative; overflow: hidden; background: white }
+.screen img {
+  float: none; margin: 0; width: 100%; display: block; position: absolute;
+  height: auto; top: 0; transform: translateY(var(--offset)); image-rendering: auto;
+}
+.marks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none }
+.photos { padding: 1.2rem; background: #f4f6fb; font-size: 1rem; color: #142548 }
+.photos b { color: #142548; display: block; text-align: center; margin-bottom: 1rem }
+.photos div { display: flex; align-items: center; gap: .6rem; padding: 1rem .75rem; background: white; border: 1px solid #c9d4e4; border-radius: .45rem; margin-top: .6rem }
+.photos span { background: #13284c; border-radius: 50%; text-align: center; line-height: 1.5rem; width: 1.5rem; color: white; flex: none }
+.photos svg { flex: 0 0 1.55rem; height: 1.55rem; margin-left: auto }
+.photos strong { display: block; text-align: center; color: white; background: #0656ed; margin-top: 1.5rem; border-radius: .3rem; padding: .55rem }
+@media screen and (max-width: 46rem) {
+  .frame { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding: 1.6rem 0 }
+  .frame h3 { font-size: 1.375rem }
+}
+@media screen and (max-width: 38rem) {
+  .wechat { display: flex }
+  .walk summary { padding: .875rem 1rem }
+  .photos { padding: .9rem }
+}
+@page { size: A4; margin: 14mm 14mm 16mm }
+@media print {
+  html { font-size: 15px; -webkit-print-color-adjust: exact; print-color-adjust: exact }
+  .guide { max-width: none; margin: 0; padding: 0; --night: white; --fog: #111a22; --mist: #283946; --sodium: #984400; --line: #bbc5cc }
+  .guide .button { display: inline-flex; background: #ffa630; color: #111a22; height: 10mm; min-height: 0 }
+  .guide .intro { padding: 8mm 0 6mm }
+  .guide h1 { font-size: 34pt }
+  .guide header { padding: 4mm 0 }
+  .step { padding: 7mm 0 7mm 11mm; break-inside: auto }
+  .step::before { top: 7.6mm }
+  .wechat { display: flow-root }
+  .wechat img { float: right; width: 38mm; margin: 0 0 0 5mm }
+  .paper-only { display: block; font-weight: 600 }
+  .steps { display: flex; flex-direction: column }
+  .step:nth-child(2) { display: contents }
+  .step:nth-child(2)::before { content: none }
+  .wechat { position: relative; border-top: 1px solid var(--line); padding: 7mm 0 7mm 11mm }
+  .wechat::before { content: "02"; position: absolute; left: 0; top: 7.6mm; color: var(--sodium); font: 500 .875rem/1.5 var(--mono) }
+  .done::before { content: "03" }
+  .walk { order: 4; margin: 0 }
+  .walk summary { display: none }
+  .sheet { break-before: page; break-inside: avoid }
+  .frame { padding: 5mm 0; height: 124mm; grid-template-columns: minmax(0,1fr) 68mm; gap: 7mm; break-inside: avoid }
+  .frame h3 { font-size: 16pt }
+  .frame p { font-size: 11pt; line-height: 1.4 }
+  .frame .screen { max-width: min(68mm, calc(111mm * (var(--ratio)))) }
+  .photos { font-size: 10pt; padding: 3mm }
+  .photos div { gap: 1mm; padding: 3mm 1mm }
+}
