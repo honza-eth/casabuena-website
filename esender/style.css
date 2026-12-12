@@ -1,0 +1,99 @@
+:root {
+  color-scheme: dark;
+  --night: #0a0f14;
+  --fog: #dfe5ea;
+  --mist: #c2ccd5;
+  --line: #33404b;
+  --sodium: #ffa630;
+  --head: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --mono: "Martian Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  padding: 0 clamp(1.125rem, 4vw, 3rem) 2rem;
+  max-width: 76rem;
+  color: var(--fog);
+  background: var(--night);
+  font: 400 1.0625rem/1.55 Archivo, system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: inherit; text-underline-offset: .24em; text-decoration-thickness: 1px }
+a:hover, strong, .accent { color: var(--sodium) }
+a:focus-visible { outline: 3px solid var(--sodium); outline-offset: 4px }
+header, footer, nav, .links, .intro { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.5rem }
+header, footer { justify-content: space-between; padding: 1.3rem 0 }
+header { border-bottom: 1px solid var(--line) }
+.brand { font: 800 1.5rem/1.1 "Big Shoulders Stencil Display", var(--head); letter-spacing: .03em; text-decoration: none }
+.label, .step::before { font: 500 .875rem/1.5 var(--mono); color: var(--sodium); text-transform: uppercase; letter-spacing: .05em }
+h1, h2, p { margin: 0 }
+h1, .choice h2 { font: 900 clamp(3rem, 8vw, 6.5rem)/1.07 var(--head); text-transform: uppercase }
+.intro { padding: clamp(2rem, 5vw, 4rem) 0 2rem; justify-content: space-between; align-items: baseline }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem }
+.choice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.5rem;
+  border-top: 1px solid var(--line);
+  padding: clamp(1.5rem, 4vw, 2.5rem) 0;
+}
+.choice h2 { font-size: clamp(2rem, 4.3vw, 3.5rem) }
+.choice p { margin: .75rem 0 1.5rem; max-width: 24rem }
+p, footer, .qr { color: var(--mist) }
+.button { display: inline-flex; min-height: 3rem; padding: .6rem 1.25rem; align-items: center; justify-content: center;
+  font-weight: 600; background: var(--sodium); color: #15110a; border-radius: 2px; text-decoration: none }
+.button:hover { background: #ffb85a; color: #15110a }
+.qr { display: grid; justify-items: center; gap: .8rem; font-size: .9375rem; text-align: center }
+img { display: block; max-width: 100%; height: auto; image-rendering: pixelated }
+.qr img { width: clamp(9.25rem, 15vw, 11.5625rem) }
+footer { border-top: 1px solid var(--line); font-size: .9375rem }
+.guide { max-width: 58rem }
+.guide h1 { margin: .75rem 0 1.25rem; font-size: clamp(2.5rem, 7vw, 4.75rem); text-wrap: balance }
+.guide .intro { display: block }
+.guide p { max-width: 66ch }
+.guide .links { margin-top: 1rem }
+h2 { font-size: clamp(1.375rem, 3vw, 1.65rem); line-height: 1.25; text-wrap: balance }
+.steps { counter-reset: step; margin: 0; padding: 0; list-style: none }
+.step { position: relative; border-top: 1px solid var(--line); padding: 1.75rem 0 1.75rem 3.5rem; display: flow-root }
+.step::before { counter-increment: step; content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 1.95rem }
+.step p, aside p { margin-top: .65rem }
+.step img { float: right; margin-left: 1.5rem; width: 10.25rem }
+aside { border-left: 3px solid var(--sodium); background: #111a22; margin-bottom: 2rem; padding: 1.5rem }
+[lang=zh] { color: var(--fog); font-weight: 600 }
+@media (max-width: 64rem) {
+  .choices { grid-template-columns: 1fr }
+  .choice { gap: 1rem; grid-template-columns: minmax(0, 1fr) auto }
+  .choice p { max-width: none }
+  .qr img { width: 11.5625rem }
+}
+@media (max-width: 38rem) {
+  header { gap: .8rem; padding: 1rem 0 }
+  .brand { font-size: 1.2rem }
+  .intro { padding: 1.5rem 0 }
+  .choice { gap: .875rem }
+  .choice p { margin: .5rem 0 1rem; font-size: 1rem }
+  .choice .links { gap: .75rem 1rem }
+  .qr img { width: 7rem }
+  .qr { font-size: .875rem; gap: .5rem }
+  .button { padding: .65rem .875rem; font-size: 1rem }
+  .step { padding: 1.5rem 0 }
+  .step h2 { margin-left: 2.4rem }
+  .step::before { top: 1.7rem }
+  .step img { float: none; margin: 1rem 0 0 }
+  .wechat { display: flex; flex-direction: column }
+  .wechat img { order: 1 }
+  aside { padding: 1.125rem }
+}
+@media (max-width: 22rem) {
+  .choice { grid-template-columns: 1fr }
+  .qr { justify-self: start }
+}
+@media print {
+  :root { color-scheme: light; --night: white; --fog: black; --mist: black; --sodium: black; --line: #777 }
+  header nav, .button, .qr a[download], .choice .links, .guide .intro .links, footer { display: none }
+  .choices { display: block }
+  .qr img { width: 40mm }
+  .step, .choice, aside { break-inside: avoid }
+  aside { background: none }
+}
