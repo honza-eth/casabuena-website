@@ -436,7 +436,7 @@ window.VEHICLES = [
     "batch": "Batch 2 (260801) · In Czechia",
     "exteriorColor": "Obsidian Black",
     "interiorColor": "Cognac Brown Nappa",
-    "mileage": "6,000–8,000 km",
+    "mileage": "",
     "regOrMfg": "Mfg 2025-11 · MY2025",
     "summary": "Executive 5.23 m six-seat luxury SUV on an 800V plug-in hybrid platform with 380 kW (517 hp), 0–100 km/h in 5.5 s, 65 kWh CATL battery, and 350 km pure EV range (1,430 km combined). Unit finished in Obsidian Black over Cognac Brown Nappa leather.",
     "metrics": [
@@ -590,10 +590,6 @@ window.VEHICLES = [
       [
         "Curb / Gross Weight",
         "2,852 kg / 3,302 kg"
-      ],
-      [
-        "Mileage",
-        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -644,7 +640,7 @@ window.VEHICLES = [
     "batch": "Batch 3 (26090) · Sea MEDU4698696",
     "exteriorColor": "Two-Tone Champagne / Deep Burgundy",
     "interiorColor": "Burgundy Red Nappa",
-    "mileage": "6,000–8,000 km",
+    "mileage": "",
     "regOrMfg": "Mfg 2025-11 · MY2025",
     "summary": "Executive 5.23 m six-seat luxury SUV on an 800V plug-in hybrid platform with 380 kW (517 hp), 0–100 km/h in 5.5 s, 65 kWh CATL battery, and 350 km pure EV range (1,430 km combined). Unit finished in Two-Tone Champagne / Deep Burgundy over Burgundy Red Nappa leather.",
     "metrics": [
@@ -798,10 +794,6 @@ window.VEHICLES = [
       [
         "Curb / Gross Weight",
         "2,852 kg / 3,302 kg"
-      ],
-      [
-        "Mileage",
-        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -852,7 +844,7 @@ window.VEHICLES = [
     "batch": "Batch 3 (26090) · Sea MEDU4698696",
     "exteriorColor": "Two-Tone Champagne / Deep Burgundy",
     "interiorColor": "Burgundy Red Nappa",
-    "mileage": "6,000–8,000 km",
+    "mileage": "",
     "regOrMfg": "Mfg 2025-11 · MY2025",
     "summary": "Executive 5.23 m six-seat luxury SUV on an 800V plug-in hybrid platform with 380 kW (517 hp), 0–100 km/h in 5.5 s, 65 kWh CATL battery, and 350 km pure EV range (1,430 km combined). Unit finished in Two-Tone Champagne / Deep Burgundy over Burgundy Red Nappa leather.",
     "metrics": [
@@ -1006,10 +998,6 @@ window.VEHICLES = [
       [
         "Curb / Gross Weight",
         "2,852 kg / 3,302 kg"
-      ],
-      [
-        "Mileage",
-        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -3556,7 +3544,7 @@ window.VEHICLES = [
     "batch": "Batch 7 (261002) · ETA Jan 20, 2027",
     "exteriorColor": "Matte Black PPF (+ Roof Rack & Ladder)",
     "interiorColor": "Charcoal Grey Quilted Nappa & Wood",
-    "mileage": "6,000–8,000 km",
+    "mileage": "",
     "regOrMfg": "MY2024",
     "summary": "Unmistakable luxury off-roader with tri-motor 4×4 (600 kW / 816 hp, 1,050 Nm), 0–100 km/h in 6.0 s, Crab Walk rear steering, and 900 mm wading depth. This unit features full Matte Black PPF, expedition roof rack, side ladder, and Scorpion All-Terrain tires.",
     "metrics": [
@@ -3710,10 +3698,6 @@ window.VEHICLES = [
       [
         "Curb Weight",
         "approx. 3,130 kg"
-      ],
-      [
-        "Mileage",
-        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -3764,7 +3748,7 @@ window.VEHICLES = [
     "batch": "Batch 7 (261002) · ETA Jan 20, 2027",
     "exteriorColor": "Matte Grey",
     "interiorColor": "Luxury Nappa (TBD on studio shoot)",
-    "mileage": "6,000–8,000 km",
+    "mileage": "",
     "regOrMfg": "MY2024",
     "summary": "Tri-motor 4×4 luxury off-road flagship (600 kW / 816 hp, 1,050 Nm, 0–100 km/h in 6.0 s, Crab Walk, 900 mm wading). Clean Matte Grey exterior without roof rack for lower garage clearance and sleeker aero.",
     "metrics": [
@@ -3918,10 +3902,6 @@ window.VEHICLES = [
       [
         "Curb Weight",
         "approx. 3,130 kg"
-      ],
-      [
-        "Mileage",
-        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -3972,7 +3952,7 @@ window.VEHICLES = [
     "batch": "Batch 9 (261102) · ETA Jan 26, 2027",
     "exteriorColor": "Confirmed upon pre-export photos",
     "interiorColor": "Confirmed upon pre-export photos",
-    "mileage": "6,000–8,000 km",
+    "mileage": "",
     "regOrMfg": "Batch 9 · ETD Jan 6, 2027",
     "summary": "Five-seat executive flagship SUV from the Taishan lineup (5.20 m length, 800V PHEV, 380 kW / 517 hp, 0–100 km/h in 5.5 s, 370 km pure EV / 1,506 km combined CLTC) offering massive rear lounge legroom and luggage space.",
     "metrics": [
@@ -4126,10 +4106,6 @@ window.VEHICLES = [
       [
         "ETD / ETA",
         "Jan 6 / Jan 26, 2027"
-      ],
-      [
-        "Mileage",
-        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -4179,7 +4155,7 @@ window.VEHICLES = [
     "batch": "Batch 9 (261102) · ETA Jan 26, 2027",
     "exteriorColor": "Confirmed upon pre-export photos",
     "interiorColor": "Confirmed upon pre-export photos",
-    "mileage": "6,000–8,000 km",
+    "mileage": "",
     "regOrMfg": "Batch 9 · ETD Jan 6, 2027",
     "summary": "Five-seat executive flagship SUV from the Taishan lineup (5.20 m length, 800V PHEV, 380 kW / 517 hp, 0–100 km/h in 5.5 s, 370 km pure EV / 1,506 km combined CLTC) offering massive rear lounge legroom and luggage space.",
     "metrics": [
@@ -4333,10 +4309,6 @@ window.VEHICLES = [
       [
         "ETD / ETA",
         "Jan 6 / Jan 26, 2027"
-      ],
-      [
-        "Mileage",
-        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
