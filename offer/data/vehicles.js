@@ -228,7 +228,7 @@ window.VEHICLES = [
     "batch": "Batch 2 (260801) · In Czechia",
     "exteriorColor": "Metallic Blue",
     "interiorColor": "Dark Sport Interior",
-    "mileage": "Pre-export / low km",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "MY2025",
     "summary": "Pure-electric 800V five-door shooting brake with dual-motor AWD, 475 kW (646 hp), and 0–100 km/h in 2.95 s. Combines supercar acceleration with wagon practicality and ultra-fast 5.5C charging.",
     "metrics": [
@@ -384,8 +384,8 @@ window.VEHICLES = [
         "2,230–2,330 kg"
       ],
       [
-        "Seating",
-        "5"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -436,7 +436,7 @@ window.VEHICLES = [
     "batch": "Batch 2 (260801) · In Czechia",
     "exteriorColor": "Obsidian Black",
     "interiorColor": "Cognac Brown Nappa",
-    "mileage": "Pre-export / low km",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Mfg 2025-11 · MY2025",
     "summary": "Executive 5.23 m six-seat luxury SUV on an 800V plug-in hybrid platform with 380 kW (517 hp), 0–100 km/h in 5.5 s, 65 kWh CATL battery, and 350 km pure EV range (1,430 km combined). Unit finished in Obsidian Black over Cognac Brown Nappa leather.",
     "metrics": [
@@ -592,8 +592,8 @@ window.VEHICLES = [
         "2,852 kg / 3,302 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -644,7 +644,7 @@ window.VEHICLES = [
     "batch": "Batch 3 (26090) · Sea MEDU4698696",
     "exteriorColor": "Two-Tone Champagne / Deep Burgundy",
     "interiorColor": "Burgundy Red Nappa",
-    "mileage": "Pre-export / low km",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Mfg 2025-11 · MY2025",
     "summary": "Executive 5.23 m six-seat luxury SUV on an 800V plug-in hybrid platform with 380 kW (517 hp), 0–100 km/h in 5.5 s, 65 kWh CATL battery, and 350 km pure EV range (1,430 km combined). Unit finished in Two-Tone Champagne / Deep Burgundy over Burgundy Red Nappa leather.",
     "metrics": [
@@ -800,8 +800,8 @@ window.VEHICLES = [
         "2,852 kg / 3,302 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -852,7 +852,7 @@ window.VEHICLES = [
     "batch": "Batch 3 (26090) · Sea MEDU4698696",
     "exteriorColor": "Two-Tone Champagne / Deep Burgundy",
     "interiorColor": "Burgundy Red Nappa",
-    "mileage": "Pre-export / low km",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Mfg 2025-11 · MY2025",
     "summary": "Executive 5.23 m six-seat luxury SUV on an 800V plug-in hybrid platform with 380 kW (517 hp), 0–100 km/h in 5.5 s, 65 kWh CATL battery, and 350 km pure EV range (1,430 km combined). Unit finished in Two-Tone Champagne / Deep Burgundy over Burgundy Red Nappa leather.",
     "metrics": [
@@ -1008,8 +1008,8 @@ window.VEHICLES = [
         "2,852 kg / 3,302 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -1060,7 +1060,7 @@ window.VEHICLES = [
     "batch": "Batch 4 (260902) · Rail UNSU0125719",
     "exteriorColor": "Metallic Grey (Full PPF)",
     "interiorColor": "Cognac Brown Nappa",
-    "mileage": "Pre-export / low km (exact odo on request)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "MY2025",
     "summary": "Flagship 5.24 m six-seat luxury SUV on a 900V hybrid architecture with 660 kW (898 hp), 0–100 km/h in 3.9 s, and 70 kWh CATL Freevoy battery (380 km CLTC EV range). Finished in Metallic Grey (Full PPF) over Cognac Brown Nappa leather.",
     "metrics": [
@@ -1216,8 +1216,8 @@ window.VEHICLES = [
         "3,045–3,095 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -1268,7 +1268,7 @@ window.VEHICLES = [
     "batch": "Batch 4 (260902) · Rail UNSU0125719",
     "exteriorColor": "Gloss Black (Full PPF)",
     "interiorColor": "Cognac Brown Nappa",
-    "mileage": "Pre-export / low km (exact odo on request)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "MY2025",
     "summary": "Flagship 5.24 m six-seat luxury SUV on a 900V hybrid architecture with 660 kW (898 hp), 0–100 km/h in 3.9 s, and 70 kWh CATL Freevoy battery (380 km CLTC EV range). Finished in Gloss Black (Full PPF) over Cognac Brown Nappa leather.",
     "metrics": [
@@ -1424,8 +1424,8 @@ window.VEHICLES = [
         "3,045–3,095 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -1684,7 +1684,7 @@ window.VEHICLES = [
     "batch": "Batch 5 (260903) · Rail CICU3659343",
     "exteriorColor": "Matte Black PPF",
     "interiorColor": "Cognac Brown Nappa",
-    "mileage": "Pre-export / low km (exact odo on request)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Mfg 2025-09-27 · MY2025",
     "summary": "Flagship 5.24 m six-seat luxury SUV on a 900V hybrid architecture with 660 kW (898 hp), 0–100 km/h in 3.9 s, and 70 kWh CATL Freevoy battery (380 km CLTC EV range). Finished in Matte Black PPF over Cognac Brown Nappa leather.",
     "metrics": [
@@ -1840,8 +1840,8 @@ window.VEHICLES = [
         "3,045–3,095 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -1892,7 +1892,7 @@ window.VEHICLES = [
     "batch": "Batch 5 (260903) · Rail KLRU4001581",
     "exteriorColor": "Pearl White (Full PPF)",
     "interiorColor": "Cognac Brown Nappa",
-    "mileage": "Pre-export / low km (exact odo on request)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Mfg 2025-09-27 · MY2025",
     "summary": "Flagship 5.24 m six-seat luxury SUV on a 900V hybrid architecture with 660 kW (898 hp), 0–100 km/h in 3.9 s, and 70 kWh CATL Freevoy battery (380 km CLTC EV range). Finished in Pearl White (Full PPF) over Cognac Brown Nappa leather.",
     "metrics": [
@@ -2048,8 +2048,8 @@ window.VEHICLES = [
         "3,045–3,095 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -2100,7 +2100,7 @@ window.VEHICLES = [
     "batch": "Batch 5 (260903) · Rail CICU3659343",
     "exteriorColor": "Pearl White (Full PPF)",
     "interiorColor": "Cognac Brown Nappa",
-    "mileage": "Pre-export / low km (exact odo on request)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Mfg 2025-09-20 · MY2025",
     "summary": "Flagship 5.24 m six-seat luxury SUV on a 900V hybrid architecture with 660 kW (898 hp), 0–100 km/h in 3.9 s, and 55 kWh CATL Freevoy battery (300 km CLTC EV range). Finished in Pearl White (Full PPF) over Cognac Brown Nappa leather.",
     "metrics": [
@@ -2256,8 +2256,8 @@ window.VEHICLES = [
         "3,030 kg"
       ],
       [
-        "Seating",
-        "6 (2+2+2)"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -3556,7 +3556,7 @@ window.VEHICLES = [
     "batch": "Batch 7 (261002) · ETA Jan 20, 2027",
     "exteriorColor": "Matte Black PPF (+ Roof Rack & Ladder)",
     "interiorColor": "Charcoal Grey Quilted Nappa & Wood",
-    "mileage": "Pre-export (exact odo on request)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "MY2024",
     "summary": "Unmistakable luxury off-roader with tri-motor 4×4 (600 kW / 816 hp, 1,050 Nm), 0–100 km/h in 6.0 s, Crab Walk rear steering, and 900 mm wading depth. This unit features full Matte Black PPF, expedition roof rack, side ladder, and Scorpion All-Terrain tires.",
     "metrics": [
@@ -3712,8 +3712,8 @@ window.VEHICLES = [
         "approx. 3,130 kg"
       ],
       [
-        "Seating",
-        "5"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -3764,7 +3764,7 @@ window.VEHICLES = [
     "batch": "Batch 7 (261002) · ETA Jan 20, 2027",
     "exteriorColor": "Matte Grey",
     "interiorColor": "Luxury Nappa (TBD on studio shoot)",
-    "mileage": "Pre-export (exact odo on request)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "MY2024",
     "summary": "Tri-motor 4×4 luxury off-road flagship (600 kW / 816 hp, 1,050 Nm, 0–100 km/h in 6.0 s, Crab Walk, 900 mm wading). Clean Matte Grey exterior without roof rack for lower garage clearance and sleeker aero.",
     "metrics": [
@@ -3920,8 +3920,8 @@ window.VEHICLES = [
         "approx. 3,130 kg"
       ],
       [
-        "Seating",
-        "5"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -3972,7 +3972,7 @@ window.VEHICLES = [
     "batch": "Batch 9 (261102) · ETA Jan 26, 2027",
     "exteriorColor": "Confirmed upon pre-export photos",
     "interiorColor": "Confirmed upon pre-export photos",
-    "mileage": "Pre-export (pending Lark sheet)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Batch 9 · ETD Jan 6, 2027",
     "summary": "Five-seat executive flagship SUV from the Taishan lineup (5.20 m length, 800V PHEV, 380 kW / 517 hp, 0–100 km/h in 5.5 s, 370 km pure EV / 1,506 km combined CLTC) offering massive rear lounge legroom and luggage space.",
     "metrics": [
@@ -4128,8 +4128,8 @@ window.VEHICLES = [
         "Jan 6 / Jan 26, 2027"
       ],
       [
-        "Category",
-        "M1 Flagship SUV"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
@@ -4179,7 +4179,7 @@ window.VEHICLES = [
     "batch": "Batch 9 (261102) · ETA Jan 26, 2027",
     "exteriorColor": "Confirmed upon pre-export photos",
     "interiorColor": "Confirmed upon pre-export photos",
-    "mileage": "Pre-export (pending Lark sheet)",
+    "mileage": "6,000–8,000 km",
     "regOrMfg": "Batch 9 · ETD Jan 6, 2027",
     "summary": "Five-seat executive flagship SUV from the Taishan lineup (5.20 m length, 800V PHEV, 380 kW / 517 hp, 0–100 km/h in 5.5 s, 370 km pure EV / 1,506 km combined CLTC) offering massive rear lounge legroom and luggage space.",
     "metrics": [
@@ -4335,8 +4335,8 @@ window.VEHICLES = [
         "Jan 6 / Jan 26, 2027"
       ],
       [
-        "Category",
-        "M1 Flagship SUV"
+        "Mileage",
+        "6,000–8,000 km"
       ]
     ],
     "specsChassis": [
