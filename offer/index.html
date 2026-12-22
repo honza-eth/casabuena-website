@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vehicle Stock &amp; In-Transit Inventory · White-Label PDF Brochures</title>
+  <meta name="description" content="VIN-by-VIN inventory of vehicles in Czechia and in transit from China, with real per-unit photos, verified specs, and instant 5-page white-label English PDF brochures.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0f12'/%3E%3Crect x='6' y='6' width='20' height='20' fill='none' stroke='%23b87333' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Zalando+Sans+Expanded:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../nabidka/assets/vendor/pdf-lib.min.js" defer></script>
+  <script src="../nabidka/assets/vendor/fontkit.umd.min.js" defer></script>
+  <script src="data/vehicles.js" defer></script>
+  <script src="js/pdf-brochure.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">VEHICLE INVENTORY</a>
+    <p class="topbar-note">VIN-by-VIN stock &amp; in-transit · 1-click white-label PDF brochures</p>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">LIVE IMPORT INVENTORY · LISTED BY VIN</p>
+        <h1>Available &amp; In-Transit Vehicles</h1>
+      </div>
+      <div class="hero-aside">
+        <p>Every unit below is listed individually by <strong>VIN</strong> with actual pre-shipment photos, colors, mileage, and arrival status. Click any unit to generate a <strong>5-page white-label English PDF brochure</strong> with your own selling price (excl. VAT, incl. VAT, or Price on Request) and optional contact details.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" aria-label="Vehicle inventory">
+    <div class="wrap">
+      <div class="toolbar" role="toolbar" aria-label="Filter vehicles">
+        <div class="toolbar-top">
+          <div class="filters" id="filters">
+            <button type="button" class="chip is-active" data-filter="all">All Units <span id="count-all"></span></button>
+            <button type="button" class="chip" data-filter="instock">In Czechia</button>
+            <button type="button" class="chip" data-filter="transit">In Transit</button>
+            <button type="button" class="chip" data-filter="BEV">Electric (BEV)</button>
+            <button type="button" class="chip" data-filter="PHEV">PHEV / EREV</button>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Search by VIN, model, or color</span>
+            <input type="search" id="search-input" placeholder="Search VIN, model, color, batch…" autocomplete="off">
+          </label>
+        </div>
+        <div class="toolbar-bottom">
+          <div class="model-filters" id="model-filters"></div>
+          <p class="toolbar-meta" id="toolbar-meta">Verified per-VIN photos, specs &amp; 0–100 km/h figures.</p>
+        </div>
+      </div>
+
+      <div class="cards" id="vehicle-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Partner inventory catalog for client offers · All generated 5-page PDF brochures are 100% white-label.</p>
+    <p class="mono" id="footer-updated">Synced from Lark · Dec 2026</p>
+  </div>
+</footer>
+
+<!-- Modal for custom price & 5-page white-label English PDF generation -->
+<dialog class="modal" id="pdf-modal" aria-labelledby="modal-title">
+  <div class="modal-head">
+    <div>
+      <p class="modal-kicker">5-PAGE WHITE-LABEL BROCHURE (A4 · EN)</p>
+      <h2 id="modal-title">Generate PDF Brochure</h2>
+    </div>
+    <button type="button" class="modal-close" id="modal-close" aria-label="Close">✕</button>
+  </div>
+
+  <form class="modal-body" id="pdf-form" novalidate>
+    <div class="modal-car" id="modal-car-summary"></div>
+
+    <fieldset class="field-group">
+      <legend>Which price should appear in the PDF?</legend>
+      <div class="mode-grid" role="radiogroup">
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="net" checked>
+          <span><strong>Price excl. VAT</strong><small>Shows net price (ideal for EU B2B / export)</small></span>
+        </label>
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="gross">
+          <span><strong>Price incl. VAT</strong><small>Shows final gross price incl. 21% VAT</small></span>
+        </label>
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="both">
+          <span><strong>Both prices</strong><small>Shows net and gross price side by side</small></span>
+        </label>
+        <label class="mode-opt">
+          <input type="radio" name="priceMode" value="on_request">
+          <span><strong>No price</strong><small>Displays “Price on Request” in the PDF</small></span>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="price-panel" id="price-inputs-wrap">
+      <div class="currency-row">
+        <span class="label-sm">Currency</span>
+        <div class="seg" role="group" aria-label="Currency">
+          <button type="button" class="seg-btn is-active" data-currency="EUR">€ (EUR)</button>
+          <button type="button" class="seg-btn" data-currency="CZK">Kč (CZK)</button>
+        </div>
+      </div>
+
+      <div class="price-cols">
+        <label class="input-box">
+          <span>Price excl. VAT</span>
+          <div class="input-wrap">
+            <input type="text" inputmode="numeric" id="input-net" placeholder="e.g. 59 000" autocomplete="off">
+            <em class="unit-label">€</em>
+          </div>
+        </label>
+        <label class="input-box">
+          <span>Price incl. VAT (21%)</span>
+          <div class="input-wrap">
+            <input type="text" inputmode="numeric" id="input-gross" placeholder="e.g. 71 390" autocomplete="off">
+            <em class="unit-label">€</em>
+          </div>
+        </label>
+      </div>
+      <p class="hint">Enter either amount — the other is calculated automatically at 21% VAT.</p>
+    </div>
+
+    <details class="optional-contact">
+      <summary>Optional: add your own contact details on page 5 (leave blank for 100% white-label)</summary>
+      <div class="contact-cols">
+        <label class="input-box">
+          <span>Name / Dealership</span>
+          <input type="text" id="input-cname" placeholder="Leave blank for pure white-label">
+        </label>
+        <label class="input-box">
+          <span>Phone</span>
+          <input type="text" id="input-cphone" placeholder="+420 …">
+        </label>
+        <label class="input-box">
+          <span>Email</span>
+          <input type="email" id="input-cemail" placeholder="name@domain.com">
+        </label>
+      </div>
+    </details>
+
+    <div class="preview-strip" id="price-preview"></div>
+
+    <div class="modal-actions">
+      <button type="button" class="btn btn-ghost" id="modal-cancel">Cancel</button>
+      <button type="submit" class="btn btn-primary" id="modal-submit">Download 5-Page PDF</button>
+    </div>
+    <p class="status-line" id="modal-status" aria-live="polite"></p>
+  </form>
+</dialog>
+
+<!-- Fullscreen lightbox for inspecting real per-VIN photos -->
+<dialog class="lightbox" id="lightbox" aria-label="Photo preview">
+  <div class="lb-stage">
+    <img id="lb-img" src="data:," alt="">
+  </div>
+  <div class="lb-bar">
+    <p id="lb-cap"></p>
+    <div class="lb-nav">
+      <button type="button" id="lb-prev" aria-label="Previous">←</button>
+      <span id="lb-count" class="mono"></span>
+      <button type="button" id="lb-next" aria-label="Next">→</button>
+      <button type="button" id="lb-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+</body>
+</html>
